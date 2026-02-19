@@ -1,0 +1,106 @@
+.tableWrap {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: var(--border-radius);
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.4);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--color-bg-card);
+  border-radius: var(--border-radius);
+  overflow: hidden;
+  min-width: 480px;
+}
+
+.th {
+  background: var(--color-accent-gold);
+  color: #0d1117;
+  padding: 11px 16px;
+  text-align: left;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-size: 0.72rem;
+}
+
+.suhoorHead {
+  color: #1a3a50;
+}
+
+.iftarHead {
+  color: #4a1a00;
+}
+
+.headSub {
+  font-weight: 400;
+  opacity: 0.7;
+  font-size: 0.68rem;
+}
+
+.row {
+  border-bottom: 1px solid var(--color-border);
+  transition: background 0.15s;
+}
+
+.row:last-child {
+  border-bottom: none;
+}
+
+.row:hover {
+  background: rgba(212, 160, 23, 0.05);
+}
+
+.todayRow {
+  background-color: var(--color-bg-today) !important;
+  outline: 2px solid var(--color-accent-gold);
+  outline-offset: -2px;
+}
+
+.row td {
+  padding: 11px 16px;
+  font-size: 0.92rem;
+}
+
+.dayNum {
+  font-weight: 700;
+  color: var(--color-accent-gold);
+  width: 56px;
+  position: relative;
+}
+
+.todayDot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--color-accent-gold);
+  margin-right: 6px;
+  vertical-align: middle;
+  margin-bottom: 1px;
+}
+
+.dateCell {
+  color: var(--color-text-primary);
+  white-space: nowrap;
+}
+
+.timeCell {
+  font-weight: 600;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.suhoor {
+  color: var(--color-suhoor);
+}
+
+.iftar {
+  color: var(--color-iftar);
+}
+
+@media (max-width: 520px) {
+  .row td { padding: 9px 10px; font-size: 0.85rem; }
+  .th { padding: 9px 10px; }
+}

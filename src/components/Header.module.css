@@ -1,0 +1,35 @@
+.header {
+  text-align: center;
+  padding: 2.5rem 1rem 1.5rem;
+  width: 100%;
+}
+
+.iconWrap {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 0.75rem;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--color-accent-gold);
+  letter-spacing: 0.02em;
+  margin-bottom: 0.25rem;
+}
+
+.subtitle {
+  font-size: 1.05rem;
+  color: var(--color-text-secondary);
+  margin-bottom: 0.15rem;
+}
+
+.dates {
+  font-size: 0.9rem;
+  color: var(--color-text-secondary);
+  opacity: 0.8;
+}
+
+@media (max-width: 480px) {
+  .title { font-size: 1.5rem; }
+}

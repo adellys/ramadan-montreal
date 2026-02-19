@@ -1,0 +1,76 @@
+.banner {
+  background: linear-gradient(135deg, #1a1200 0%, #1f1500 60%, #2a1a00 100%);
+  border: 1.5px solid var(--color-accent-gold);
+  border-radius: var(--border-radius);
+  padding: 1.5rem 2rem;
+  width: 100%;
+  max-width: 600px;
+  margin: 1.5rem auto;
+  text-align: center;
+  box-shadow: 0 0 24px rgba(212, 160, 23, 0.15);
+}
+
+.dayLabel {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--color-accent-gold);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 0.2rem;
+}
+
+.dateLabel {
+  font-size: 0.95rem;
+  color: var(--color-text-secondary);
+  margin-bottom: 1.25rem;
+}
+
+.times {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.timeBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.timeIcon {
+  font-size: 1.4rem;
+}
+
+.timeTitle {
+  font-size: 0.75rem;
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.timeValue {
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+.suhoor {
+  color: var(--color-suhoor);
+}
+
+.iftar {
+  color: var(--color-iftar);
+}
+
+.divider {
+  width: 1px;
+  height: 60px;
+  background: var(--color-border);
+  opacity: 0.6;
+}
+
+@media (max-width: 400px) {
+  .timeValue { font-size: 1.25rem; }
+  .banner { padding: 1.25rem 1rem; }
+}

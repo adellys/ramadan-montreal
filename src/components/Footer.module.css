@@ -1,0 +1,35 @@
+.footer {
+  margin-top: 2.5rem;
+  text-align: center;
+  width: 100%;
+  padding: 0 1rem;
+}
+
+.attribution {
+  font-size: 0.78rem;
+  color: var(--color-text-secondary);
+  margin-bottom: 0.3rem;
+}
+
+.link {
+  color: var(--color-accent-gold);
+  text-decoration: none;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+.note {
+  font-size: 0.75rem;
+  color: var(--color-text-secondary);
+  opacity: 0.7;
+  margin-bottom: 1rem;
+}
+
+.ramadan {
+  font-size: 1rem;
+  color: var(--color-accent-gold);
+  letter-spacing: 0.1em;
+  opacity: 0.8;
+}
